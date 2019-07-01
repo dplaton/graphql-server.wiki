@@ -1,4 +1,4 @@
-# Chapter 2 - Adding webpack to the mix
+# Adding webpack to the mix
 
 Adding webpack is trivial, I just used `yarn add -D` to add bunch of things
 

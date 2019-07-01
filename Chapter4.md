@@ -1,4 +1,4 @@
-# Chapter 4 - connecting to an actual backend
+# Connecting to an actual backend
 
 So far so good. We have a server, we have a schema, we have webpack to build everything. However, this doesn't mean much - our data is still inline and our schema is the simplest possible. Let's connect the server to a real backed like a Magento cloud instance (tadaaah!).
 

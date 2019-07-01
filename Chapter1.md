@@ -1,4 +1,4 @@
-# Chapter 1 - First steps
+# First steps
 
 My approach is usually "baby-steps", so I started by creating a basic Apollo Server having only [the docs](https://www.apollographql.com/docs/apollo-server/getting-started/) as my guide. In a couple minutes (more like... 10 minutes) I had a GraphQL server running with dummy data and one resolver to access it.
 
